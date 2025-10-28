@@ -214,7 +214,7 @@ GEM
     pg (1.6.2-arm64-darwin)
     pg (1.6.2-x86_64-linux)
     pg (1.6.2-x86_64-linux-musl)
-    phonelib (0.10.12)
+    phonelib (0.10.13)
     pp (0.6.3)
       prettyprint
     prettyprint (0.2.0)
